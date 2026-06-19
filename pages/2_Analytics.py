@@ -408,9 +408,8 @@ with tab_corr:
                 marker=dict(color=["#4CC9F0" if v >= 0 else "#F72585" for v in tc.values]),
                 text=[f"{v:.3f}" for v in tc.values], textposition="auto",
             ))
-            fig_tc.update_layout(**PLOTLY_LAYOUT, height=300,
-                                 yaxis=dict(gridcolor="#1e2130", range=[-1,1]),
-                                 showlegend=False)
+            fig_tc.update_layout(**PLOTLY_LAYOUT, height=300, showlegend=False)
+            fig_tc.update_yaxes(range=[-1, 1])
             st.plotly_chart(fig_tc, use_container_width=True)
 
 
