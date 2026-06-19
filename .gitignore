@@ -1,0 +1,83 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+.Python
+*.egg
+*.egg-info/
+dist/
+build/
+eggs/
+parts/
+var/
+sdist/
+wheels/
+pip-wheel-metadata/
+.installed.cfg
+lib/
+lib64/
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv/
+.env
+
+# Streamlit
+.streamlit/secrets.toml
+
+# ML model binaries (large files – regenerate with training)
+models/*.pkl
+models/*.joblib
+models/*.h5
+models/*.model
+
+# Dataset files (can be large – users upload their own)
+dataset/raw_data.csv
+dataset/processed_data.csv
+dataset/train.csv
+dataset/store.csv
+
+# Generated reports (regenerated on each run)
+reports/test_predictions.csv
+reports/actual_vs_predicted.png
+reports/residual_analysis.png
+reports/feature_importance.png
+reports/executive_report.html
+
+# Keep these tracked (small metadata files)
+!models/model_metadata.json
+!models/.gitkeep
+!dataset/schema.json
+!dataset/.gitkeep
+!reports/model_metrics.csv
+!reports/forecast.csv
+!reports/.gitkeep
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# Logs & temp
+*.log
+*.tmp
+*.temp
+logs/
+tmp/
+
+# Test artifacts
+test_pipeline.py
+check_outputs.py
+scan_pages.py
+upgrade_styles.py

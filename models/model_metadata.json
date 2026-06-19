@@ -1,0 +1,78 @@
+{
+  "best_model": "LightGBM",
+  "feature_cols": [
+    "_year",
+    "_month",
+    "_day",
+    "_dayofweek",
+    "_quarter",
+    "_weekofyear",
+    "_is_month_end",
+    "_is_month_start",
+    "_sin_month",
+    "_cos_month",
+    "_sin_dow",
+    "_cos_dow",
+    "_days_since_start",
+    "_lag_1",
+    "_lag_2",
+    "_rollmean_2",
+    "_rollstd_2",
+    "_enc_Region",
+    "_enc_Product",
+    "_enc_StoreLocation",
+    "_enc_CustomerType",
+    "_enc_entity",
+    "Quantity",
+    "UnitPrice",
+    "Discount",
+    "Returned",
+    "ShippingCost"
+  ],
+  "target_col": "TotalPrice",
+  "date_col": "Date",
+  "entity_cols": [
+    "Region",
+    "Product",
+    "StoreLocation",
+    "CustomerType"
+  ],
+  "lags": [
+    1,
+    2
+  ],
+  "windows": [
+    2
+  ],
+  "pipeline": "adaptive",
+  "n_train": 1196,
+  "n_test": 299,
+  "n_entities": 276,
+  "timestamp": "2026-06-10 18:28",
+  "metrics": {
+    "Ridge": {
+      "rmse": 946.311174,
+      "mae": 611.980737,
+      "r2": 0.850305,
+      "mape": 63.851227
+    },
+    "RandomForest": {
+      "rmse": 567.508484,
+      "mae": 197.682006,
+      "r2": 0.946163,
+      "mape": 10.431408
+    },
+    "XGBoost": {
+      "rmse": 583.460064,
+      "mae": 207.079208,
+      "r2": 0.943094,
+      "mape": 15.093507
+    },
+    "LightGBM": {
+      "rmse": 543.428658,
+      "mae": 137.826144,
+      "r2": 0.950634,
+      "mape": 7.011087
+    }
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "target_col": "TotalPrice",
+  "date_col": "Date",
+  "entity_cols": [
+    "Region",
+    "Product",
+    "StoreLocation",
+    "CustomerType"
+  ],
+  "numeric_feature_cols": [
+    "Quantity",
+    "UnitPrice",
+    "Discount",
+    "Returned",
+    "ShippingCost"
+  ],
+  "categorical_feature_cols": [],
+  "aggregation": "sum",
+  "feature_cols": [
+    "_year",
+    "_month",
+    "_day",
+    "_dayofweek",
+    "_quarter",
+    "_weekofyear",
+    "_is_month_end",
+    "_is_month_start",
+    "_sin_month",
+    "_cos_month",
+    "_sin_dow",
+    "_cos_dow",
+    "_days_since_start",
+    "_lag_1",
+    "_lag_2",
+    "_rollmean_2",
+    "_rollstd_2",
+    "_enc_Region",
+    "_enc_Product",
+    "_enc_StoreLocation",
+    "_enc_CustomerType",
+    "_enc_entity",
+    "Quantity",
+    "UnitPrice",
+    "Discount",
+    "Returned",
+    "ShippingCost"
+  ],
+  "entity_key_col": "_entity_key",
+  "lags": [
+    1,
+    2
+  ],
+  "windows": [
+    2
+  ]
+}
